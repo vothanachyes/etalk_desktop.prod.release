@@ -1,0 +1,21 @@
+# Set default behavior to automatically normalize line endings.
+* text=auto eol=lf
+
+# Force specific scripts/configs to retain LF
+*.sh text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+
+# Denote binary files to prevent Git from attempting to normalize their line endings
+*.exe binary
+*.dmg binary
+*.pkg binary
+*.deb binary
+*.AppImage binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.icns binary
